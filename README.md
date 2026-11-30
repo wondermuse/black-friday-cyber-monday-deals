@@ -1,386 +1,530 @@
-# Ctrl Friday — Black Friday & Cyber Monday Deals 2026
-
-**[Browse all deals on Ctrl Friday →](https://ctrlfriday.com/)**
-
-- Search by product, keyword, or coupon code. Filter by category and sort by discount or name.
-- Save deals in your browser and copy coupon codes in one click.
-
-<!-- sponsors:start -->
-
-## Sponsors
-
-<table>
-  <tr>
-    <td align="center"><a href="https://greatfrontend.com/?ref=bfcm&amp;gnrs=bfcm"><img src="assets/sponsors/2026/greatfrontend-interviews.svg" alt="" width="56" height="56"><br><strong>GreatFrontEnd Interviews</strong></a></td>
-    <td align="center"><a href="https://www.designgurus.io/?aff=kJSIoU"><img src="assets/sponsors/2026/design-gurus.png" alt="" width="56" height="56"><br><strong>Design Gurus</strong></a></td>
-    <td align="center"><a href="https://www.educative.io/?aff=x23W"><img src="assets/sponsors/2026/educative.png" alt="" width="56" height="56"><br><strong>Educative</strong></a></td>
-    <td align="center"><a href="https://bytebytego.com/?fpr=techinterviewhandbook"><img src="assets/sponsors/2026/bytebytego.png" alt="" width="56" height="56"><br><strong>ByteByteGo</strong></a></td>
-  </tr>
-</table>
-
-Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a mention in GreatFrontEnd’s **Cyber Monday roundup** on LinkedIn, Instagram, and X.
-
-**5 slots remaining** at $199 each, live until 31 Dec 2026. [Become a sponsor](SPONSORS.md).
-
-<!-- sponsors:end -->
-
-**Deals last checked: 26 Nov 2026.**
-
----
-
-<div>
 <p align="center">
-  <a href="https://www.greatfrontend.com/?utm_source=github&utm_medium=referral&utm_campaign=bfcm&gnrs=bfcm">
-    <img src="./assets/greatfrontend.gif" alt="GreatFrontEnd Interviews Platform" width="100%">
-  </a>
+  <img src="assets/banner.webp" width="1200" alt="Black Friday 2026 notebook collage">
 </p>
-</div>
-
----
-
-## 📚 Quick navigation
-
-<!-- category-navigation:start -->
-
-- 🎓 [Technical interviews preparation](#technical-interviews-preparation) <!-- category:technical-interviews-preparation -->
-- 👩‍🏫 [Developer courses](#developer-courses) <!-- category:developer-courses -->
-- 🛠️ [Developer tools](#developer-tools) <!-- category:developer-tools -->
-- 🖥️ [Developer infra](#developer-infra) <!-- category:developer-infrastructure -->
-- 🤖 [Developer AI](#ai-powered-tools-for-developers) <!-- category:ai-powered-tools-for-developers -->
-- 📚 [Developer books](#developer-books) <!-- category:books-for-developers-and-software-engineers -->
-- 💅 [UI kits & Starter kits](#ui-kits-and-starter-kits) <!-- category:ui-kits-starter-kits -->
-- 🖌️ [Design tools](#design-tools) <!-- category:design-tools -->
-- 🎨 [Design kits](#design-kits) <!-- category:design-kits -->
-- 🧑‍🏫 [Design courses](#design-courses) <!-- category:design-courses -->
-- 📖 [Design books](#design-books) <!-- category:design-books -->
-- 🧠 [AI tools](#ai-tools) <!-- category:general-ai-tools -->
-- ⚡ [Productivity](#productivity) <!-- category:productivity-tools -->
-- 🪟 [Desktop setup](#desktop-setup) <!-- category:desktop-customization -->
-- 📸 [Screen capture](#screen-capture) <!-- category:screen-capture -->
-- 🧰 [Utilities](#utilities) <!-- category:utilities -->
-- 💼 [Business tools](#business-tools) <!-- category:business-tools -->
-- 📣 [Marketing & SEO](#marketing-and-seo) <!-- category:marketing-seo -->
-- 💬 [Social media](#social-media) <!-- category:social-media-tools -->
-- 💰 [Finance](#finance) <!-- category:finance-tools -->
-- 💪 [Health & fitness](#health-and-fitness) <!-- category:health-and-fitness -->
-- 🧩 [Miscellaneous](#miscellaneous) <!-- category:miscellaneous -->
-
-<!-- category-navigation:end -->
-
-- [Contribute a deal](#contributing)
-
-<!-- category-sections:start -->
-
-## Technical interviews preparation
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [GreatFrontEnd Interviews](https://greatfrontend.com/?ref=bfcm&gnrs=bfcm) | Complete front end interview prep platform built by ex-FAANG engineers. 500+ practice questions across coding, UI, system design with detailed solutions. By the author of Blind 75 | 30% off all plans with code **BF30**, on top of the lifetime and bundle discounts already on the site (bundle: 51% off list price) | Ends Nov 29 | ✅ |
-| [Design Gurus](https://www.designgurus.io/?aff=kJSIoU) | One-stop portal For tech interviews. By the creators of Grokking the System Design Interview | Thanksgiving Sale: 70% off everything, 90% off the All Courses bundle | Ends about Nov 27 | ✅ |
-| [Educative](https://www.educative.io/?aff=x23W) | Offers interactive text-based courses on coding interviews, system design, and software engineering | Up to 60% off; Unlimited annual plans 55% off | - | ✅ |
-| [ByteByteGo](https://bytebytego.com/?fpr=techinterviewhandbook) | Visual system design, coding and ML interview courses by Alex Xu | 50% off launch sale: lifetime $499 (was $999), one year $189 (was $399) | - | ✅ |
-| [AlgoMonster](https://shareasale.com/r.cfm?b=1873647&u=3114753&m=114505&urllink=&afftrack=) | Structured way to prepare for coding interviews | Pro Lifetime $159 (was $378) | Ends Nov 30, 11:59 PM EST | ✅ |
-
-<!-- category-link -->
-[View all Technical interviews preparation deals](https://ctrlfriday.com/?category=technical-interviews-preparation&year=2026#deals)
-
-## Developer courses
-
-<a name="courses"></a>
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [GreatFrontEnd Interviews](https://greatfrontend.com/?ref=bfcm&gnrs=bfcm) | Complete front end interview prep platform built by ex-FAANG engineers. 500+ practice questions across coding, UI, system design with detailed solutions. By the author of Blind 75 | 30% off all plans with code **BF30**, on top of the lifetime and bundle discounts already on the site (bundle: 51% off list price) | Ends Nov 29 | ✅ |
-| [Design Gurus](https://www.designgurus.io/?aff=kJSIoU) | One-stop portal For tech interviews. By the creators of Grokking the System Design Interview | Thanksgiving Sale: 70% off everything, 90% off the All Courses bundle | Ends about Nov 27 | ✅ |
-| [Educative](https://www.educative.io/?aff=x23W) | Offers interactive text-based courses on coding interviews, system design, and software engineering | Up to 60% off; Unlimited annual plans 55% off | - | ✅ |
-| [ByteByteGo](https://bytebytego.com/?fpr=techinterviewhandbook) | Visual system design, coding and ML interview courses by Alex Xu | 50% off launch sale: lifetime $499 (was $999), one year $189 (was $399) | - | ✅ |
-| [GreatFrontEnd Projects](https://greatfrontend.com/projects?ref=bfcm&gnrs=bfcm) | A platform to build high quality project challenges with beautiful & modular designs, guided by ex-FAANG senior engineers and an active community | Extra 30% off all Projects plans with code **BF30**, on top of the existing plan and bundle discounts | Ends Nov 29 | ✅ |
-
-<!-- category-link -->
-[View all Developer courses deals](https://ctrlfriday.com/?category=developer-courses&year=2026#deals)
-
-## Developer tools
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [BucketMate](https://bucketmate.app/pricing?ref=greatfrontend) | A Finder-style S3-compatible manager for macOS. | **BF2026** - 40% off lifetime licenses | Nov 2 to Dec 1, 2026 | ✅ |
-| [GitKraken](https://www.gitkraken.com/pricing) | Devtools that simplify & supercharge Git | **BLACKFRIDAY2026** - 60% off the first year | - | ✅ |
-| [LocalCan](https://www.localcan.com/) | Develop apps with Public URLs and .local domains | 50% off the first year of Solo or Pro with **BF50**, or Lifetime for $69 (was $99) with **LIFETIME69** | Ends Dec 1 | ✅ |
-| [Proxyman](https://proxyman.com/) | Best-in-class native macOS app to capture, decrypt, and mock your HTTP(s) requests/ responses with powerful debugging tools | 30% off all plans with code **BF2026** | Nov 19 to Dec 3, 2026 | ✅ |
-| [RunJS](https://runjs.app/) | The JavaScript playground for your desktop | **BLACKFRIDAY2026** - 30% off | Ends about Dec 2 | ✅ |
-
-<!-- category-link -->
-[View all Developer tools deals](https://ctrlfriday.com/?category=developer-tools&year=2026#deals)
-
-## Developer infra
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [Kinsta](https://kinsta.com/black-friday/) | Managed WordPress hosting, also application, database and static site hosting | 50% off monthly plans for 3 months, 3 months free on annual plans | Ends Dec 1 | ✅ |
-| [Cloudways](https://www.cloudways.com/en/) | Managed cloud hosting for WordPress, PHP and Node.js apps. | 80% off the first 2 months for new accounts with code **BFCM802**, up to $200 off per month | Sign up by Dec 4 | ✅ |
-| [Hosting.com](https://hosting.com/black-friday/) | Managed web hosting, WordPress plans, VPS and dedicated servers. | Up to 89% off eligible 12-month web hosting plans. Starter is $1.49/month for the first year when paid upfront. | Ends Nov 30, 2026 | ✅ |
-| [Hostinger](https://www.hostinger.com/black-friday) | Web hosting with WordPress, website builder and VPS plans. | Up to 85% off 48-month hosting plans, plus 2x Hostinger credits | Oct 19 to Dec 14, 2026 | ✅ |
-| [Pulsetic](https://pulsetic.com/black-friday/) | Uptime monitoring and status pages for websites. | 40% off the first year of a yearly plan or the first month of a monthly plan with code **KEEPITGREEN40** | Ends Tue Dec 1, 11:59 pm PT | ✅ |
-
-<!-- category-link -->
-[View all Developer infra deals](https://ctrlfriday.com/?category=developer-infrastructure&year=2026#deals)
-
-## AI-powered tools for developers
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [BoltAI](https://boltai.com) | Switch between top AI services and local models. All from a single native app on your Mac | About 40% off one-time licenses with code **BFCM2026**. Pro $99 to $59, Pro+ $199 to $119, and Lifetime $399 to $239 | Ends Dec 1 | ✅ |
-| [GoStudio.ai](https://www.gostudio.ai/?ref=greatfrontend) | Create custom, studio-quality AI headshots and branded portraits in minutes—perfect for founders, creators, and professionals who want high-credibility visuals without photoshoots | 30% off | Ends Dec 1 | ✅ |
-| [inReels.ai](https://www.inreels.ai) | Create stunning videos in seconds using AI. Turn text, PDFs, or images into videos. Repurpose content for YouTube, TikTok, Reels, and more | **BLACKFRIDAY2026** - 50% off yearly plans | Ends about Dec 1 | ✅ |
-| [SharpAPI](https://sharpapi.com/en/pricing) | AI workflow automation API for product descriptions, resume parsing, job match scoring, SEO tags, and more | **BF2026** - 40% off every plan, valid 12 months | Ends Nov 30 | ✅ |
-| [Creative Tim](https://www.creative-tim.com/ui/black-friday-2026) | UI kits, templates and AI app-building kits; the Black Friday bundle includes AI kits, templates and App Builder credits. | Black Friday bundles from $129 one-time (up to 79% off), limited quantity | Through Nov 29 | ✅ |
-
-<!-- category-link -->
-[View all AI-powered tools for developers deals](https://ctrlfriday.com/?category=ai-powered-tools-for-developers&year=2026#deals)
-
-## Developer books
-
-<a name="books-for-developers-and-software-engineers"></a>
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [LabEx](https://labex.io/learn) | Learn Linux, DevOps & Cybersecurity with Hands-on Labs | Black Friday 2026: **2026BF30** - 30% off or **2026BF50** - 50% off | Ends about Nov 28 | ✅ |
-| [Nil Coalescing Swift and SwiftUI books](https://nilcoalescing.com/black-friday) | In-depth ebooks on SwiftUI, Swift Charts and the Swift language by Natalia Panferova, plus the SwiftFairy code review tool. | 30% off all books ($35 to $25 each), SwiftFairy and apps | Nov 18 to Dec 2 | ✅ |
-| [macOS Apps Step by Step and Escape from Tutorial Hell](https://troz.net/post/2026/black_friday_2026/) | Self-published Swift and macOS development books by Sarah Reichelt, with lifetime updates. | 30% off both books | Until Dec 3 | ✅ |
-| [Exploring Java Libraries: A Developer's Guide (Volume 1)](https://leanpub.com/java-libraries-guide-1/c/BLACKFRIDAY50) | Practical guide covering 250 Java libraries for Core Systems, NIO, Concurrency, and JVM internals. | 50% off ($19.99 to $10.00) with code **BLACKFRIDAY50** (auto-applied on Leanpub, also on Gumroad) | Nov 25 to Dec 10, 2026 | ✅ |
-| [Exploring Java Libraries: A Developer's Guide (Volume 2)](https://leanpub.com/java-libraries-guide-2/c/BLACKFRIDAY50) | Advanced guide covering 200+ Java libraries for Performance, Networking, Data Processing, and Architecture. | 50% off ($19.99 to $10.00) with code **BLACKFRIDAY50** (auto-applied on Leanpub, also on Gumroad) | Nov 25 to Dec 10, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Developer books deals](https://ctrlfriday.com/?category=books-for-developers-and-software-engineers&year=2026#deals)
-
-## UI kits & Starter kits
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [daisyUI](https://daisyui.com/store/) | Official templates made by daisyUI | A new code every day; the discount drops 5% a day (25% off on Nov 26). Find the current code in the banner on the store page | Ends Dec 1 (00:00 UTC) | ✅ |
-| [FormBold](https://formbold.com/) | A complete web form solution that includes a form API, backend, and builder. Get website form submissions directly to your inbox, Slack, Sheet, Notion, Telegram and more | 40% off paid plans with code **BLFCM2026**. | Ends Dec 1, 23:59 UTC | ✅ |
-| [MDB Bootstrap Pro/Bundle](https://mdbootstrap.com/) | MDB - Material Design for Bootstrap v5 | MDB AI Bundle $149, 30% off other offers, code **BF2026** | - | ✅ |
-| [Next.js Templates](https://getnextjstemplates.com/) | Next.js Templates for Your Upcoming Projects | **BFCM** - 40% off all templates | Ends about Dec 1 | ✅ |
-| [TailAdmin](https://tailadmin.com/) | Open source Tailwind CSS Admin Dashboard Template | 30% off plans with code **BLFCM2026**. | Ends Dec 1, 2026 | ✅ |
-
-<!-- category-link -->
-[View all UI kits & Starter kits deals](https://ctrlfriday.com/?category=ui-kits-starter-kits&year=2026#deals)
-
-## Design tools
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [1DesignTool](https://1designtool.com/#pricing) | Give coding agents access to a local design workspace. | 50% off the one-time Pro licence with code **BFDEALS50**: $29 → $14.50 for 1 device, $59 → $29.50 for 3, $89 → $44.50 for 5, first 100 orders | Nov 19 to Nov 29, 2026 | ✅ |
-| [AppScreenPro](https://appscreenpro.com/) | Design App Store and Google Play listing screenshots in a browser. | 30% off the lifetime license ($29 to $20.30) with code **30BF2026** | Nov 12 to Dec 1, 2026 | ✅ |
-| [Bindrik](https://bindrik.com/en) | Prepare book cover and interior print files for Amazon KDP. | 43% off, $39 (was $69), one-time purchase, with code **BLACKFRIDAY2026** | Nov 23 to Nov 30, 2026 | ✅ |
-| [BirdFrame](https://getbirdframe.com/) | Batch-crop and prepare photos of birds on a Mac. | 33% off the one-time unlock: $29.99 → $19.99. No code needed | Nov 20 to Dec 1, 2026 | ✅ |
-| [Control](https://cntrl.site/black-friday-2026) | Design responsive websites on a freeform canvas. | First-year annual pricing with **PRBF30** for Pro ($228 to $156) or **STBF30** for Studio ($468 to $324). Both renew at the regular price | Nov 26 to Dec 1, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Design tools deals](https://ctrlfriday.com/?category=design-tools&year=2026#deals)
-
-## Design kits
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [lineicons](https://lineicons.com/) | 5300+ line icons for designers and developers with Pro CDN, multiple variations, an icon editor, and more. Available in WebFont, SVG, React, Vue and Figma files | 40% off all plans with code **BLFCM2026**. | Ends Dec 1, 2026 | ✅ |
-| [Craftwork](https://craftwork.design) | A marketplace of 3,900+ Figma UI kits, Framer templates, fonts, icons and 3D packs, with one plan that unlocks all of them. | Lifetime Pro for $224 instead of $449, or a year for $74 | Ends Nov 30 | ✅ |
-| [Creative Market](https://creativemarket.com/finds/black-friday-cyber-monday-sale) | A marketplace of fonts, graphics, templates and illustrations sold by independent creators. | Cyber Sale: 10%, 20% and 30% off participating fonts, graphics and templates, up to 30% off select assets Nov 30 to Dec 2 | Nov 24 to Dec 4, 2026 | ✅ |
-| [Envato Elements](https://elements.envato.com/pricing) | A subscription to unlimited downloads of templates, UI kits, fonts, graphics, mockups and stock media. | Up to 40% off all plans (except Enterprise) for the first 12 months, applied automatically | Ends Dec 1, 10:00 AM UTC | ✅ |
-| [Freepik (Magnific)](https://www.magnific.com/pricing) | A stock library of vectors, photos, icons and PSD files with AI image and video tools, now sold under the Magnific name. | Up to 62% off annual plans plus gift AI credits; Business plans from 3 seats up to 40% off | Ends Dec 1, 08:00 CET | ✅ |
-
-<!-- category-link -->
-[View all Design kits deals](https://ctrlfriday.com/?category=design-kits&year=2026#deals)
-
-## Design courses
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [Flux Academy](https://www.flux-academy.com) | Web design training; its AI Web Design Collection bundles its AI trainings for web designers with lifetime access. | 75% off the AI Web Design Collection | - | ✅ |
-| [Piccalilli courses](https://piccalil.li/black-friday/) | Courses on CSS, JavaScript and UI design by Andy Bell and others. | 50% off every course | Nov 23 to Dec 4 | ✅ |
-| [Supercharge Design](https://supercharge.design/black-friday) | Video courses and resources on UI/UX design, from fundamentals to design systems. | $400 off Lifetime All-access; courses from $99 | Ends Nov 30, 11:59 PM Pacific | ✅ |
-| [Designlab](https://designlab.com/black-friday-cyber-sale-2026) | Mentor-led training and career programs in UX and UI design. | $200 off eligible courses and Lab Sessions with **BF2026**, or $500 off certification programs with **BFCERT**. Limited program spots. | Ends Dec 2, 2026 |  |
-| [Uxcel](https://uxcel.com/uxcel-bfcm-live) | Interactive UI and UX lessons, assessments and certifications. | 62.5% off the first year of Pro Yearly and up to 60% off certifications. A limited Lifetime Pro offer is also available. | Ends Nov 30, 2026 at 11:59 PM ET or when spots sell out |  |
-
-<!-- category-link -->
-[View all Design courses deals](https://ctrlfriday.com/?category=design-courses&year=2026#deals)
-
-## Design books
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [Practical UI](https://www.practical-ui.com/) | Adham Dannaway’s guide to designing accessible interfaces, with a Figma design system and a DESIGN.md file. | The book, Figma design system, and DESIGN.md are $79 USD plus tax as a bundle, compared with $138 for the book and design system separately. No code needed | Ends Nov 30, 2026 | ✅ |
-| [ARTBOOK Design Books](https://www.artbook.com/blog-event-black-friday-2026.html) | Books on graphic design, typography, and visual culture from museum and independent publishers. | 30% off eligible books with **blackfriday2026**. Limited editions and titles excluded from discounting are ineligible | Ends Nov 30, 2026 | ✅ |
-| [Counterprint Books](https://www.counter-print.co.uk/collections/counterprinttitles) | Independent publisher of books on visual identity, packaging, typography, and graphic design. | 20% off books published by Counterprint with **BFCM26**. The promotion also includes a free A5 risograph print | Ends Nov 30, 2026 at midnight GMT | ✅ |
-| [An Introduction to User Experience Design](https://www.routledge.com/An-Introduction-to-User-Experience-Design-Integrating-Research-Practitioner-and-Student-Perspectives/Studente/p/book/9781003785286) | A UX design textbook that brings together research, practitioner examples, and student perspectives. | 25% off through Routledge’s Black Friday book sale | Nov 17–Dec 3, 2026, ending at 6 PM GMT | ✅ |
-| [viction:ary Design Books](https://victionary.com/collections/stay-inspired) | Print books on typography, branding, illustration, and graphic design. | Up to 20% off select books, automatically applied. In USD, Mini Type In Use Bundle is $60 instead of $75 and A Book on Zines is $36 instead of $45 | Nov 26–30, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Design books deals](https://ctrlfriday.com/?category=design-books&year=2026#deals)
-
-## AI tools
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [AI Limits](https://apps.apple.com/app/id6819589802) | Track usage quotas and reset times for several AI subscriptions. | Up to 67% off Lifetime (one-time purchase). iPhone/iPad: $29.99 → $9.99 with code **BLACKFRIDAY** ([redeem](https://apps.apple.com/redeem?ctx=offercodes&id=6819589802&code=BLACKFRIDAY)). Mac: $49.99 → $16.99 with code **BLACKFRIDAYMAC** ([redeem](https://apps.apple.com/redeem?ctx=offercodes&id=6819589802&code=BLACKFRIDAYMAC)). Android: $29.99 → $9.99, no code needed, Nov 27 – Dec 1. US pricing; local prices vary. Until Dec 1, 2026 | Nov 27 to Dec 1, 2026 | ✅ |
-| [AI Toolbox](https://www.ai-toolbox.co/pricing) | Organize AI chats in a browser and add search, folders, and export. | 50% off Lifetime ($49.50) and All Access Lifetime ($99.50), one-time payment, with code **BLACKFRIDAY**. Monthly, Annual and Teams not included | Ends Nov 30, 2026 | ✅ |
-| [BibiGPT](https://bibigpt.co/en/shop?ref=BLACKFRIDAY) | Create transcripts and summaries of articles, videos, and podcasts. | 50% off Plus and Pro, first payment, with code **BLACKFRIDAY** (applied automatically from this link): Plus yearly $142.56 → $71.28 ($5.94/mo), Pro yearly $250.56 → $125.28 | Ends Dec 1, 2026, 11:59 PM PT | ✅ |
-| [Blip AI](https://www.blipai.app/black-friday) | Use AI dictation and meeting notes in the same app. | Flat 50% off all plans, on every bill (not just the first), with code **BLACKFRIDAY2026**: Pro yearly $144 → $72/year, Pro monthly $15 → $7.50/month, for as long as you stay subscribed | Nov 23 to Dec 2, 2026, 11:59 PM PT | ✅ |
-| [Blumify](https://blumify.io/pro) | Follow mentions and interviews from leaders in technology, business, and markets. | 50% off the first year of Unlimited: $59.99 → $29.99/year, no code needed | Ends Nov 30, 2026, 23:59 PT | ✅ |
-
-<!-- category-link -->
-[View all AI tools deals](https://ctrlfriday.com/?category=general-ai-tools&year=2026#deals)
-
-## Productivity
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [ActionClip](https://actionclip.app/black-friday-deal) | Run custom AI actions on selected text from a floating Mac menu. | 25% off Individual lifetime: $12 → $9 for 1 Mac. Also $15 for up to 3 Macs or $29 for up to 10 Macs. Lifetime access and updates; automatically applied, no code needed | Ends Nov 29, 2026, 23:59 UTC | ✅ |
-| [Aevo](https://aevo.so/en/pricing) | Organize tasks and notes and compare their effort and priority visually. | 25% off Pro Lifetime with code **BLACKFRIDAY26LIFETIME**: €199 → €149 one-time or 30% off for 1 year with code **BLACKFRIDAY26**: €70 → €49 | Nov 27 to Nov 30, 2026 | ✅ |
-| [AI Teleprompter](https://aiteleprompterapp.com) | Record videos with a voice-controlled teleprompter on iPhone or iPad. | 50% off Annual first year and Lifetime. US pricing: Annual first year $39.99 → $19.99, Lifetime $49.99 → $24.99; local prices vary. No code needed, applied automatically in the app. New subscribers only | Nov 20, 2026 to Jan 1, 2027 | ✅ |
-| [AppsByMo](https://appsbymo.app/) | Browse a collection of independent Mac and iPhone apps. | 50% off every paid app. Mac apps bought direct: code **BLACKFRIDAY** at checkout (e.g. Cue $29 → $14.50, Scry $24 → $12). App Store apps half price, no code (e.g. Wick $15.99 → $7.99, Margin for iPhone $5.99 → $2.99) | Nov 9 to Dec 1, 2026 | ✅ |
-| [Astrolinks](https://astrolinks.org/black-friday/) | Track time per client and build timesheets on Mac or Windows. | 60% off the first year of Pro (Yearly): $90 → $36/yr with code **BF60YEAR** (applied automatically on Pro Yearly at checkout) | Nov 26 to Dec 1, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Productivity deals](https://ctrlfriday.com/?category=productivity-tools&year=2026#deals)
-
-## Desktop setup
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [AbcTab](https://solocraft.app/abctab) | Switch Mac apps by typing their first letter in English or Pinyin. | 50% off Lifetime License, one-time purchase, no subscription ($9.99 → $4.99). Code **BF50** | Nov 27 to Dec 2, 2026 | ✅ |
-| [AppBrisk](https://appbrisk.candyyue.com/en/pricing/) | Open apps or focus their windows with one keyboard shortcut. | 50% off Pro lifetime: US$2.99 (normally US$5.99), tax included, up to 3 devices. Automatically applied at checkout; no code needed: 59 p.m. PT | Nov 19 to Nov 30, 2026, 11:59 | ✅ |
-| [AppGrid](https://appgridmac.com/pricing/) | Group applications and browse them in a customizable Mac launcher. | 50% off lifetime Direct Pro for up to five Macs ($25 → $12.50 USD before tax). Code **BF2026** is applied at checkout | Nov 20 to Nov 30, 2026 | ✅ |
-| [Argon](https://argonmac.com/) | Put media controls, a clipboard, and a file tray in the MacBook notch. | 27% off: €14.99 → €10.99 one-time, no code needed. 48-hour free trial, 2 Macs per license | Ends Nov 30, 2026 | ✅ |
-| [Assignee](https://www.assignee.app) | Switch between running apps from a focused Mac launcher. | 30% off with code **BFCM26** at checkout | Ends Nov 30, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Desktop setup deals](https://ctrlfriday.com/?category=desktop-customization&year=2026#deals)
-
-## Screen capture
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [CleanShot X](https://cleanshot.com/pricing) | Screenshot and screen recording app for Mac. | 30% off CleanShot Basic ($35 to $24.50) and 50% off the first year of CleanShot Pro, no code needed | - | ✅ |
-| [ScreenSnap Pro](https://www.screensnap.pro/pricing) | Screenshot and screen recording app for Mac and Windows with annotation tools. | 50% off the lifetime license ($39 to $19.50), no code needed | Ends Nov 30 | ✅ |
-| [AntShot](https://antshot.com/) | Capture full web pages as screenshots in Chrome or Edge. | 35% off Pro Lifetime with code **BLACKFRIDAY26**: $39 → $25.35 one-time, includes all future updates | Nov 12 to Dec 2, 2026 | ✅ |
-| [Captureze](https://captureze.com/) | Schedule website captures and compare the resulting screenshots over time. | Up to 50% off annual plans, no code needed (Starter $190 -> $95/yr, Pro $490 -> $245/yr, Business $1490 -> $1043/yr) | Ends Dec 1, 2026 | ✅ |
-| [CursorClip](https://cursorclip.com/pricing/) | Record Mac tutorials with zoom and cursor effects. | Lifetime for $49, one-time payment, no subscription. Code **BLACKFRIDAY** is applied automatically at checkout | Ends Nov 30, 2026, 11:59 P.M PT | ✅ |
-
-<!-- category-link -->
-[View all Screen capture deals](https://ctrlfriday.com/?category=screen-capture&year=2026#deals)
-
-## Utilities
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [anon.li](https://anon.li/pricing) | Use email aliases and encrypted sharing tools from an open-source privacy service. | 40% off all paid plans for 12 months with code **BLKFRI40** at card checkout (e.g. Plus yearly $69.49 → $41.69, Pro yearly $89.89 → $53.93 for the first year) | Nov 2 to Dec 6, 2026 | ✅ |
-| [AudioBo](https://apps.apple.com/us/app/audiobo-m4b-audiobook-maker/id6754019673) | Package audio files as M4B audiobooks with chapters and metadata. | 50% off the app, a one-time purchase: $9.99 → $4.99, no code needed (Mac App Store price) | Nov 26 to Dec 1, 2026 | ✅ |
-| [AudioRecorder.app](https://apps.apple.com/app/apple-store/id6742782372) | Record system and microphone sound from a Mac. | 60% off the Lifetime unlock: $24.99 → $9.99, one-time purchase on the Mac App Store, applied automatically, no code needed | Nov 20 to Dec 1, 2026 | ✅ |
-| [Aurio](https://aurio.dev/) | Reduce background noise from the Mac microphone in calls. | 25% off, $30 (was $40) for the app to keep plus a year of updates, with code **BLACKFRIDAY26** | Nov 24 to Dec 1, 2026 | ✅ |
-| [BatchSet](https://batchset.com/pricing) | Process batches of images and PDFs in a browser. | 50% off Seller plan for 3 months with code **BFCM26** ($9 → $4.50/mo, Nov 26 - Dec 2, 2026) | Nov 26 to Dec 2, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Utilities deals](https://ctrlfriday.com/?category=utilities&year=2026#deals)
-
-## Business tools
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [Accurate Scheduler](https://accuratescheduler.com/pricing/) | Schedule appointments, manage staff calendars, and take payments online. | 50% off paid monthly and yearly plans with code **FSBFCM2026** at checkout. Starter: $3 → $1.50 monthly or $30 → $15 yearly | - | ✅ |
-| [Autentique](https://www.autentique.com.br/en) | Send documents for electronic signature and track their signing status. | 30% off the annual Professional plan ($179 → $119/year), no code needed. Extra 20% off with code **BFF61H8**, which stacks with the annual discount | Ends Nov 30, 2026 | ✅ |
-| [AY Grants](https://grants.ayskilllab.com/#pricing) | Browse open public grant programs in the US, UK, and EU. | 50% off the first month on the monthly plan, no code needed (applied automatically at checkout): $9 → $4.50 for the first month, then renews at $9/mo | Nov 22 to Nov 30, 2026, 11:59 PM US Pacific | ✅ |
-| [AY Tenders](https://tenders.ayskilllab.com/#pricing) | Find government tender notices from several countries in one place. | 50% off the first month on monthly plans, no code needed (applied automatically at checkout): Tenders $19 → $9.50, Tenders + Grants $24 → $12 for the first month, then the normal monthly price | Nov 22 to Nov 30, 2026, 11:59 PM US Pacific | ✅ |
-| [BugSmash](https://bugsmash.io/pricing) | Collect design reviews and approvals with comments pinned to the work. | 50% off the first year on all yearly plans with code **BLACKFRIDAY50**: Starter $228 → $114, Team $588 → $294, Agency $1,188 → $594 | Nov 25 to Nov 30, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Business tools deals](https://ctrlfriday.com/?category=business-tools&year=2026#deals)
-
-## Marketing and SEO
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [Adstudio](https://useadstudio.com/pricing) | Manage campaigns across major advertising networks from one tool. | 50% off your first year on yearly plans, no code needed (e.g. Hobby $192 → $96/year, Business $384 → $192/year per workspace, until Dec 1, 2026) | Ends Dec 1, 2026 | ✅ |
-| [Airbridge](https://www.airbridge.io/en/black-friday) | Measure app installs, marketing attribution, and paid conversion. | 50% off Core Plan for your first 6 paid months with code **BLACKFRIDAY26** | Ends Nov 30, 2026 | ✅ |
-| [AltTextLab](https://www.alttextlab.com/black-friday) | Generate contextual alt text for website images. | 40% off one-time credit packs (from $6 → $3.60) and the first year of Pro annual (from $48 → $28.80) with code **BF2026** | Ends Dec 1, 2026 | ✅ |
-| [Appfigures](https://appfigures.com/platform/pricing) | Track App Store and Google Play rankings, keywords, and competitors. | 50% off monthly or annual plans for 12 months with code **BF2650**: Monitor $44.99 → $22.49/mo (annual $35.99 → $17.99/mo), Boost 5 $399.99 → $199.99/mo (annual $349.99 → $174.99/mo); up to $200/mo off; upgrade required for existing members | Nov 23 to Nov 30, 2026 | ✅ |
-| [AppRankHero](https://apprankhero.com/pricing) | Follow app keyword rankings on the App Store and Google Play. | 30% off annual Pro and Studio plans with code **BLACKFRIDAY30**: Pro $49.99 → $34.99, Studio $124.99 → $87.49 for the first year | Nov 27 to Dec 1, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Marketing & SEO deals](https://ctrlfriday.com/?category=marketing-seo&year=2026#deals)
-
-## Social media
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [BlogToPin](https://blogtopin.com/black-friday) | Create and schedule Pinterest graphics from a blog or store. | 40% off any annual plan with code **BF40**, Nov 2 - Dec 1, 2026 (Starter $299 → $179.40/year, Agency $599 → $359.40/year, Enterprise $1499 → $899.40/year) | Nov 2 to Dec 1, 2026 | ✅ |
-| [Burnpedia](https://burnpedia.app/black-friday) | Design, schedule, and measure Pinterest posts from one dashboard. | 40% off the first year of any yearly plan (Basic $89 → $53.40, Pro $149 → $89.40, Agency $489 → $293.40), no code needed | Ends Nov 30, 2026 | ✅ |
-| [HookTide](https://hooktide.io/pricing) | Draft LinkedIn posts and replies in a learned writing style. | 50% off the first year of the Pipeline yearly plan with code **BLACKFRIDAY50**, applied automatically at yearly checkout ($588 → $294, about $24.50/mo; renews at $588) | Nov 23 to Dec 1, 2026 | ✅ |
-| [LinkedMash](https://www.linkedmash.com/pricing) | Organize saved LinkedIn posts and compose and schedule new ones. | 30% off the first year of Premium yearly with code **BF2026**, new subscribers only: $99 → $69.30. Enter the code at checkout. Renews at $99/year. Nov 27 - Dec 1, 2026 (ends 8:59 AM Europe/Berlin) | Nov 27 to Dec 1, 2026, 8:59 AM | ✅ |
-| [Loudwell](https://loudwell.app/black-friday/?s=bf-awe) | Use local media to build a week of posts on an Apple silicon Mac. | 40% off your first year with code **BF40**: Solo £49.99 → £29.99/year or £4.99 → £2.99/mo, Studio £99.99 → £59.99/year or £9.99 → £5.99/mo, for the first 12 months | Nov 27 to Dec 1, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Social media deals](https://ctrlfriday.com/?category=social-media-tools&year=2026#deals)
-
-## Finance
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [BaroqTech](https://baroqtech.com/black-friday) | Review MetaTrader 5 strategies and their results after trading costs. | Black plan, first year €599 instead of €1,249 (€1.64 a day, billed for year one). 7 days free · 14-day refund. No code needed, 23:59 Zurich. Renews at €3.42 a day (€1,249/yr) | Ends Nov 30, 2026, 23:59 | ✅ |
-| [BrassWell](https://brasswell.app/black-friday) | Keep invoices, receipts, mileage, and other self-employment records together. | 25% off the first year of Pro yearly with code **BLACKFRIDAY25**: $299 → $224.25. New subscribers. 14-day free trial, no card | Nov 23 to Nov 30, 2026 | ✅ |
-| [Capitally](https://www.mycapitally.com/?discount=BLACK26) | Track a multi-asset portfolio with end-to-end encrypted records. | 30% off yearly and 5-year Navigator and Captain plans with code **BLACK26**: Navigator €150 → €105/year, Captain €300 → €210/year. 14-day free trial, no credit card | Nov 24 to Dec 7, 2026 | ✅ |
-| [Cashculator](https://cashculator.app) | Plan cash flow and budgets in a personal finance app. | 50% off ($130 → $65) Lifetime | Ends Nov 30, 2026 | ✅ |
-| [ChartScout](https://chartscout.io/black-friday) | Watch for chart patterns and receive alerts on crypto markets. | 40% off ChartScout Pro for 3 months. Discount automatically applied; no coupon code needed | - | ✅ |
-
-<!-- category-link -->
-[View all Finance deals](https://ctrlfriday.com/?category=finance-tools&year=2026#deals)
-
-## Health and fitness
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [Brain Root](https://getbrainroot.com/) | Play short mobile games for memory, attention, and logic. | 75% off Premium Lifetime (one-time purchase) on iOS and Android. US pricing: $39.99 → $9.99 USD; local prices vary. Applied automatically, no code needed | Ends Dec 1, 2026 | ✅ |
-| [Countless: Push Up Counter](https://apps.apple.com/app/id6807464779) | Count push-ups using iPhone and the motion sensors in compatible AirPods. | 50% off the first year of Pro (yearly plan): $17.99 → $8.99 USD in the US; local prices vary. Code **COUNTLESSBF** ([redeem here](https://apps.apple.com/redeem?ctx=offercodes&id=6807464779&code=COUNTLESSBF)). New subscribers | Ends Dec 1, 2026 | ✅ |
-| [Dark Sleep](https://darksleep.app/#pricing) | Play calming sounds or use guided breathing and a sleep alarm. | Black Friday: Lifetime $29.99 → $19.99 (one-time purchase, no subscription) and Annual $19.99 → $9.99 for the first year (new subscribers). Applied automatically in the App Store, no code needed. US pricing; local prices vary | Nov 3 to Nov 30, 2026 | ✅ |
-| [Dayora](https://www.dayora.ai/black-friday) | Keep a voice or text journal with AI reflections and mood tracking. | 40% off Plus yearly for your first year: $72 → $43.20 USD; local prices vary. New subscribers on the web, no code needed | Nov 24 to Dec 1, 2026 | ✅ |
-| [FastingLady](https://www.ujiapps.com/fastinglady) | Track intermittent fasting windows alongside menstrual cycles. | Scheduled 40% off Lifetime (one-time purchase). US pricing: $24.99 → $14.99 USD; local prices vary | Nov 27 to Dec 1, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Health & fitness deals](https://ctrlfriday.com/?category=health-and-fitness&year=2026#deals)
-
-## Miscellaneous
-
-| **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
-| :- | :- | :- | :- | :- |
-| [Afolio](https://afolio.app/#black-friday) | Catalog a LEGO collection by set, figure, or part on Apple devices. | 70% off Afolio Pro (one-time purchase, covers Mac, iPhone and iPad): US$19.99 → US$5.99 with App Store offer code **BF26**. [Redeem in the App Store](https://apps.apple.com/redeem?ctx=offercodes&id=6764484145&code=BF26) | Ends Dec 1, 2026 | ✅ |
-| [Baby Monitor: Private Cam](https://apps.apple.com/app/id6785552555) | Use two phones on the same network as a baby monitor. | 50% off the first year of Pro yearly on iPhone with code **BLACKFRIDAY50** ([redeem](https://apps.apple.com/redeem?ctx=offercodes&id=6785552555&code=BLACKFRIDAY50)). US pricing: $14.99 → $7.49 USD; local prices vary. iOS only, Android has no discount | Nov 25 to Dec 1, 2026 | ✅ |
-| [Bilang](https://bilang.org/pricing) | Practice speaking and writing for everyday language situations or interviews. | 20% off all plans with code **BF26**. Learner €4.99 → €3.99/mo, €50.90 → €40.72/yr. Teacher €7.99 → €6.39/mo, €81.50 → €65.20/yr | Nov 15 to Dec 1, 2026 | ✅ |
-| [Channel Surfer](https://channelsurfer.tv/upgrade/?code=BLACKFRIDAY50) | Browse YouTube channels in a TV-guide-style interface. | 50% off Supporter Monthly with code **BLACKFRIDAY50** (US$4.50/month for six months, then US$9/month). For accounts without an active paid subscription | Nov 27 to Nov 30, 2026 | ✅ |
-| [Clock Widget+](https://apps.apple.com/us/app/clock-widget/id6664064747) | Put customizable world clock faces on a phone or tablet. | 50% off Lifetime (one-time purchase) on the App Store and Google Play. US pricing: $19.99 → $9.99 USD; local prices vary. Applied automatically, no code needed | Nov 27 to Nov 30, 2026 | ✅ |
-
-<!-- category-link -->
-[View all Miscellaneous deals](https://ctrlfriday.com/?category=miscellaneous&year=2026#deals)
-
-<!-- category-sections:end -->
-
----
-
-## Don't miss out on future deals
-
-⭐ **Star this repository** to get notified about Black Friday and Cyber Monday deals for developers and designers in 2026.
-
-🔖 **[Bookmark Ctrl Friday](https://ctrlfriday.com/)** for the latest deals.
-
----
+
+# Awesome Black Friday Deals for Developers — 2026
+
+**Languages:** [English](README.md) · [简体中文](i18n/README_zh.md) · [Español](i18n/README_es.md) · [Français](i18n/README_fr.md) · [Deutsch](i18n/README_de.md) · [日本語](i18n/README_ja.md) · [Русский](i18n/README_ru.md) · [한국어](i18n/README_ko.md) · [Português](i18n/README_pt.md)
+
+Black Friday and Cyber Monday deals on developer tools, technical learning, and software. Curated by [LabEx](https://labex.io/).
+
+## Contents
+
+- [LabEx Black Friday](#labex)
+- [Security & Privacy](#security)
+- [Developer Tools](#development)
+- [Cloud & Hosting](#cloud)
+- [AI Tools](#ai)
+- [Design & Media](#design)
+- [Website Builders & Templates](#web)
+- [Productivity & Utilities](#productivity)
+- [Business & Marketing](#business)
+
+Prices are in USD unless another currency is shown. `—` means no amount or single code is listed. Offers may apply to selected plans; follow the product link for dates and full terms.
+
+<a name="labex"></a>
+
+<p align="center">
+  <img src="assets/labex.webp" height="64" alt="LabEx">
+</p>
+<h2 align="center">LabEx Black Friday</h2>
+
+<p align="center"><strong>Black Friday is LabEx's only sale of the year.</strong></p>
+
+Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser. Both offers are available to new and existing users through **December 7, 2026**.
+
+| Product | Discount | Sale price (USD) | Code |
+| --- | --- | --- | --- |
+| [LabEx Pro · 1 year](https://labex.io/checkout?type=2&coupon=2026BF30) | **30% off** | **$69.90** | `2026BF30` |
+| [LabEx Pro · 2 years](https://labex.io/checkout?type=4&coupon=2026BF50) | **50% off** | **$99.90** | `2026BF50` |
+
+<a name="security"></a>
+
+<p align="center">
+  <img src="assets/security.webp" height="112" alt="">
+</p>
+<h2 align="center">Security &amp; Privacy</h2>
+
+| Product | Discount | Sale price | Code |
+| --- | --- | --- | --- |
+| [1Password](https://1password.com/pricing/password-manager) | Approx. 25% off · first year | From $2.99 / month · billed yearly | — |
+| [anon.li](https://anon.li/pricing) | 40% off · first year | $41.69 / year · Plus, first year | `BLKFRI40` |
+| [AppSecD](https://dedsecops.com/pricing) | 30% off · all paid plans | From $14 / month · Starter | — |
+| [Aster Mail](https://astermail.org/) | 50% off | $4.49 / month | — |
+| [CyberGhost](https://www.cyberghostvpn.com/) | 83% off | $61.32 / 28 months | — |
+| [ExpressVPN](https://www.expressvpn.com/pricing) | Up to 80% off | From $83.72 / 28 months | — |
+| [HOL Guard](https://hol.org/guard) | 30% off | — | `PROTECT-YOUR-AGENT` |
+| [Imunify360](https://www.imunify360.com/) | Up to 40% off | — | — |
+| [IPVanish](https://www.ipvanish.com/black-friday/) | See offer | From $2.19 / month · 2-year plan | — |
+| [Leave Me Alone](https://leavemealone.com/pricing/) | 83% off · Unlimited plan, yearly | $59 / year · Unlimited inboxes, same price at renewal | — |
+| [NordPass](https://nordpass.com/black-friday/) | Up to 50% off · annual | — | — |
+| [NordVPN](https://nordvpn.com/black-friday/) | Up to 78% off | From $3.49 / month · prepaid plan | — |
+| [OffSeq Breach](https://breach.offseq.com/en#pricing) | 50% off | — | `BLACK` |
+| [OffSeq Pulse](https://pulse.offseq.com/pricing) | 50% off · first year or month, new customers | €2 / device / month · billed yearly, first year, excl. VAT | — |
+| [OffSeq Threat Radar](https://radar.offseq.com/pricing) | 50% off · first month | €6 / month · Individual, first month, incl. VAT | — |
+| [Presend](https://getpresend.com/) | 20% off | — | `BF20` |
+| [Private Internet Access](https://www.privateinternetaccess.com/buy-vpn-online) | 83% off | Approx. $2.03 / month · 40-month term | — |
+| [Proton Mail](https://proton.me/mail/black-friday) | 50% off | — | — |
+| [Proton Pass](https://proton.me/pass/black-friday) | Up to 60% off | $23.88 / year · Plus, first year | — |
+| [Proton VPN](https://protonvpn.com/black-friday) | 70% off · Plus, first year | $35.88 / first year · Plus | — |
+| [PureVPN](https://www.purevpn.com/black-friday) | 87% off | $101.55 / 5 years | — |
+| [SecretShot](https://secretshot.zorrinapps.com/#black-friday) | 50% off Pro Lifetime (regularly $29.99 USD) | $14.99 USD · lifetime | `BFCM26` |
+| [Surfshark](https://surfshark.com/pricing) | Up to 90% off | From $67.23 / 27 months | — |
+| [TinyShield](https://tinyshield.proxyman.com/pricing) | 30% off | $20.30 · Standard | `BF2026` |
+
+<a name="development"></a>
+
+<p align="center">
+  <img src="assets/development.webp" height="112" alt="">
+</p>
+<h2 align="center">Developer Tools</h2>
+
+| Product | Discount | Sale price | Code |
+| --- | --- | --- | --- |
+| [1bench](https://1bench.dev/black-friday) | 50% off | $99.00 · lifetime | `FCBF26` |
+| [Aba Search and Replace](https://www.abareplace.com/) | 50% off | $15.00 · lifetime | `Sale2026` |
+| [Akev](https://akev.dev/pricing) | 30% off | $34.30 · one-time, Pro licence | `BLACKFRIDAY` |
+| [APIKO](https://apiko.app/) | 10% bonus credits · paid top-ups, through Nov 27, 2026 (PT) | — | — |
+| [Atelier](https://appsbymo.app/atelier/) | 50% off | — | `BLACKFRIDAY` |
+| [BucketMate](https://www.bucketmate.app/pricing) | 40% off | $23.40 · lifetime | `BF2026` |
+| [ClipAudit](https://clipaudit.app/) | 40% off | — | `BLACKFRIDAY2026` |
+| [ContextClip](https://noteifyapp.com/contextclip/) | 30% off | $6.99 · standard license | `MACPLUSBLACKFRIDAY26` |
+| [data-peek](https://www.datapeek.dev/pricing) | 40% off · Nov 26–Dec 1, 2026 (PT) | $17.40 / year · Pro | — |
+| [Device MCP](https://devicemcp.ai/pricing) | 30% off | $48.30 · lifetime | `BF2026` |
+| [DevIntern](https://devintern.com/pricing/) | 40% off · first invoice · Nov 20–Dec 1, 2026 | $59.40 · one-time Supporter License or first month of Team | `BLACKFRIDAY26` |
+| [DevUtils](https://devutils.com/) | 60% off | — | `BLACKFRIDAY2026` |
+| [DynoTable](https://dynotable.com/) | 50% off | $54.00 / year | `BF50` |
+| [ExtensionLaunch](https://extensionlaunch.com/) | 20% off | $183.00 · 50 directory submissions | `BF2026` |
+| [Git On The Go](https://gitonthego.com/) | 40% off | $5.99 · one-time | — |
+| [HackUtilities](https://hackutilities.com/) | 50% off | — | `BFCM2026` |
+| [JuxtaCode](https://juxtacode.app/black-friday/) | 40% off | $24.00 · one-time | `BLACKFRIDAY26` |
+| [Karve](https://karve.dev/pricing/) | 75% off | $9.99 · one-time | — |
+| [Layerwise](https://layerwise.app/pricing) | 20% off | $12.00 / month | `BLACKFRIDAY2026` |
+| [Lidnight](https://lidnight.app/en/buy/) | 50% off | — | `BF50` |
+| [Looq](https://parcse.com/looq) | 10% off | $9.00 · one-time | `PARCSEBLACKFRIDAY` |
+| [Needling](https://andretan0.gumroad.com/l/leqnw/BLACKFRIDAY) | 60% off | $3.82 · one-time | — |
+| [Open Pi - Raspberry Pi Manager](https://openpi.uk/) | About 20% off · through Nov 30, 2026 (PT); 500 redemptions | US$4.79 · single-user lifetime | [`ARTSVITBF20`](https://apps.apple.com/redeem?ctx=offercodes&id=6762019524&code=ARTSVITBF20) |
+| [Piloterr](https://www.piloterr.com/blackfriday) | 50% off · first 3 months | From $24.50 / month · first 3 months | `BLACKFRIDAY50` |
+| [PortDroid](https://portdroid.net/black-friday-2026) | 50% off | $4.69 · lifetime | `CYBER_2026` |
+| [Proxyman](https://proxyman.com/pricing) | 30% off | $62.30 · Standard | `BF2026` |
+| [Pulsetic](https://pulsetic.com/black-friday) | 35% off · first payment · Nov 16–Dec 3, 2026 | $58.50 / year · Solo, first year | `BLACKFRIDAY35` |
+| [React PDF Kit](https://www.react-pdf-kit.dev/pricing) | 50% off | $44.50 · one-time | `BFCM2026` |
+| [Runestone](https://apps.apple.com/us/app/runestone-text-editor/id1548193893) | 50% off | $4.99 · one-time | — |
+| [SaaScaffold](https://saascaffold.com/pricing) | 50% off · Nov 21–Dec 6, 2026 | $49.00 · one-time | — |
+| [Social Fetch](https://www.socialfetch.dev/black-friday) | 2× credits · first month on new monthly plans, first 3 months on new annual plans, and credit packs | $59.00 · one-time Growth pack, 50,000 credits | — |
+| [SQLPro Studio](https://apps.apple.com/us/app/sqlpro-studio/id985614903?mt=12) | Up to 50% off | — | — |
+| [SSH Workbench](https://sshworkbench.com/) | 50% off | $99.00 · lifetime | `FCBF26` |
+| [TablePlus](https://tableplus.com/pricing) | 25% off | $74.25 · one-time | `BLACK_FRIDAY_2026` |
+| [TablePro](https://tablepro.app/black-friday) | 40% off | $47.40 · one-time | `BLACKFRIDAY2026` |
+| [TCP Viewer](https://tcpviewer.proxyman.com/pricing) | 30% off | $20.30 · Standard | `BF2026` |
+| [TeaGo](https://teago.artsvit.com/) | About 20% off · through Nov 30, 2026 (PT); 500 redemptions | US$3.99 · single-user lifetime | [`ARTSVITBF20`](https://apps.apple.com/redeem?ctx=offercodes&id=6805488091&code=ARTSVITBF20) |
+| [Toplify](https://toplify.app) | $40 off · Nov 15–Dec 1, 2026 | $49.99 USD · lifetime (was $89.99) | [`BLKFR2026`](https://apps.apple.com/redeem?ctx=offercodes&id=6782706682&code=BLKFR2026) |
+| [VMPal](https://vmpal.com/pricing) | 25% off | $51.75 · one-time | — |
+| [WhaleDeck](https://apps.apple.com/us/app/docker-manager-gui-whaledeck/id1581548562) | 40% off | $35.00 · lifetime | — |
+| [WP Foreman](https://wpforeman.com/black-friday/) | Lifetime offer | From $199.00 · lifetime, 25 sites | — |
+
+<a name="cloud"></a>
+
+<p align="center">
+  <img src="assets/cloud.webp" height="112" alt="">
+</p>
+<h2 align="center">Cloud &amp; Hosting</h2>
+
+| Product | Discount | Sale price | Code |
+| --- | --- | --- | --- |
+| [BlazeHosting](https://blazehosting.com.br/) | 25% off | — | — |
+| [ChemiCloud](https://chemicloud.com/wordpress-hosting) | Up to 88% off | From $1.49 / month · 36-month billing | — |
+| [Cloudways](https://www.cloudways.com/en/promo-code.php) | 80% off · first 2 months | From $2.20 / month · first 2 months | `BFCM802` |
+| [DediRock](https://dedirock.com/) | See offer | $9.88 / year | — |
+| [ESN Hosting](https://panel.esnoffical.com/plans) | 85% off · first month | $0.67 · first month | — |
+| [Faivelo](https://faivelo.com/black-friday) | 80% off | $12.00 / year | — |
+| [FlyWP](https://flywp.com/black-friday-deals/) | Lifetime offer | From $249.00 · lifetime | — |
+| [Hosting.com](https://hosting.com/black-friday/) | Up to 89% off | — | — |
+| [Hostinger](https://www.hostinger.com/black-friday) | Up to 85% off | From $2.24 / month · see billing term | — |
+| [Hostinger VPS](https://www.hostinger.com/vps-hosting) | Up to 70% off | From $6.49 / month · see billing term | — |
+| [HostPapa](https://www.hostpapa.com/deals/) | Up to 90% off | From $1.25 / month · 3-year billing | — |
+| [Interdata](https://interdata.vn/blackfriday/) | Up to 75% off | — | — |
+| [Karma.Domains](https://karma.domains/en/black-friday/) | 50% off | — | — |
+| [Kinsta](https://kinsta.com/black-friday/) | 3 months free on annual plans · 50% off first 3 months on monthly plans · new customers | — | — |
+| [PawnHoster](https://www.pawnhoster.com/vps-hosting) | 30% off | — | — |
+| [SiteGround](https://www.siteground.com/web-hosting.htm) | See offer | — | — |
+| [Static.app](https://static.app/black-friday) | 35% off · first payment · Nov 16–Dec 1, 2026 | $39.00 / year · Starter, first year | `BLACKFRIDAY35` |
+| [VM6 Networks](https://www.vm6.co.uk/promotions) | Up to 60% off | — | — |
+
+<a name="ai"></a>
+
+<p align="center">
+  <img src="assets/ai.webp" height="112" alt="">
+</p>
+<h2 align="center">AI Tools</h2>
+
+| Product | Discount | Sale price | Code |
+| --- | --- | --- | --- |
+| [AI Fiesta](https://aifiesta.ai/) | See offer | — | — |
+| [AI Toolbox](https://www.ai-toolbox.co/pricing) | 50% off | $49.50 · lifetime | `BLACKFRIDAY` |
+| [Blip AI Pro](https://www.blipai.app/) | 50% off · first year | — | — |
+| [BoltAI](https://boltai.com/pricing) | 40% off | $239.40 · lifetime | `BFCM2026` |
+| [ChatPlayground AI](https://www.stacksocial.com/sales/chatplayground-ai-unlimited-plan-lifetime-subscriptions?aid=a-jlklv1a4) | 90% off | $63.00 · lifetime | — |
+| [ConceptViz](https://conceptviz.app/pricing) | Lifetime offer | $299.00 · lifetime | — |
+| [Enconvo](https://enconvo.com/pricing) | 30% off · Lifetime and first Cloud payment · Nov 20–Dec 7, 2026 | $41.30 · Standard, lifetime | — |
+| [FastScribe](https://fastscribe.org/pricing) | $31 off · first year, plus 6,500 bonus credits · no active subscription | $89.00 / year · Pro, first year | — |
+| [Fluent 2](https://fluentmac.app/) | 25% off | $36.75 · Basic | `BF2026` |
+| [MakeMidas](https://makemidas.com/pricing) | Up to 25% more credits · credit packs | $10 · 1,250 credits (was 1,000) · one-time | — |
+| [Mo](https://appsbymo.app/mo/) | 50% off | — | `BLACKFRIDAY` |
+| [Nivon](https://nivon.ai/) | 30% off | — | `BLFCM2026` |
+| [PDF Pals](https://pdfpals.com/buy) | 20% off Basic/Plus; $149 lifetime | $149.00 · lifetime | `BF20` |
+| [PromptClaw](https://vifly.net/) | 50% off | $4.49 · lifetime | — |
+| [RewriteBar](https://rewritebar.com/) | 50% off | $14.50 · lifetime | `BF2026` |
+| [Rezi](https://www.rezi.ai/pricing) | 70% off · first 3 months | $8.70 / month · first 3 months | `Blackfriday2026` |
+| [Runable](https://runable.com/pricing) | See offer | — | — |
+| [SciFig](https://scifig.ai/black-friday) | Extra 20% off | $80.00 / year · Starter, first year | — |
+| [ScribeToAny](https://scribetoany.com/) | 30% off | — | — |
+| [Sintra AI](https://sintra.ai/pricing) | See offer | — | — |
+| [Skillry](https://skillry.dev/pricing) | 50% off · first month or year of Pro; $80 off Founding Lifetime | $9.99 / month · first month; $79.00 / year · first year; $169.00 · lifetime | — |
+| [Slashspace](https://www.slashspace.ai/) | 51% off | $122.01 · lifetime | `BF2026` |
+| [SmartyTab](https://smartytab.app/) | 30% off | $69.30 · lifetime | — |
+| [Supacite](https://supacite.com/) | Lifetime offer | $89.00 early tier; $129.00 later · lifetime | `CITEBF` |
+| [Tidio Lyro AI](https://www.tidio.com/black-friday/) | $1 monthly introductory offer | $1.00 / month · first 2 months | — |
+| [TypingMind](https://www.typingmind.com/) | 60% off | — | `BLACKFRIDAY2026` |
+| [Vinaa](https://www.vinaa.ai/) | 44% off | $39.00 · lifetime | — |
+| [Vogoo AI](https://vogoo.ai/black-friday) | 40% off | $89.64 / year · Pro | — |
+| [Voibe](https://www.getvoibe.com/pricing/) | 25% off · Dictation and Work plans, through Nov 30, 2026 | $149.25 · Dictation lifetime; $299.25 · Work lifetime | `BFCM26` |
+| [Wiredesk](https://wiredesk.ai/pricing) | 30% off | From $27.30 / month · billed yearly, first year | `BLACKFRIDAY2026` |
+| [Wovo](https://wovo.one/#pricing) | 50% off · Pro & Max yearly | $72 / year · Pro; $174 / year · Max | — |
+
+<a name="design"></a>
+
+<p align="center">
+  <img src="assets/design.webp" height="112" alt="">
+</p>
+<h2 align="center">Design &amp; Media</h2>
+
+| Product | Discount | Sale price | Code |
+| --- | --- | --- | --- |
+| [3DRoomDesign.ai](https://3droomdesign.ai/pricing) | 50% bonus credits · one-time packs; up to 300 bonus credits · eligible monthly plans, first month | From US$9.90 · one-time; from US$19.90 / month · first month | — |
+| [Atmos](https://atmos.style/) | Up to 50% off | $79.50 · lifetime | `BF2026` |
+| [AudioRecorder.app](https://apps.apple.com/app/apple-store/id6742782372?mt=8) | 60% off | $9.99 · lifetime | — |
+| [BatchMark](https://batchmark.dispatchcat.com/holiday-sale/) | 50% off | $39.99 · lifetime | — |
+| [Bimg AI](https://bimg.ai/black-friday) | 50% off | — | — |
+| [Bindrik](https://bindrik.com/en) | 43% off | $39.00 · one-time | `BLACKFRIDAY2026` |
+| [BirdFrame](https://getbirdframe.com/#black-friday) | 33% off | $19.99 · one-time | — |
+| [chordlist](https://apps.apple.com/redeem?ctx=offercodes&id=6798344297&code=BLACKFRIDAY2026) | See offer | €2.99 · one-time; Germany | `BLACKFRIDAY2026` |
+| [Compresto](https://compresto.app/pricing) | 40% off | From $29.40 · lifetime | `BFCM26` |
+| [Cutfac](https://cutfac.com/pricing) | 40% off | From $29.40 · one-time | `BF2026` |
+| [Dabbit](https://dabbit.app/) | 30% off | — | `BLACKFRIDAY` |
+| [ElevenLabs](https://elevenlabs.io/pricing) | See offer | — | — |
+| [ETK Image Compressor Pro](https://shakster24.gumroad.com/l/fcnkut) | 66% off | $10.20 · lifetime | `ETKBF66` |
+| [FaceCam](https://gracehuang.gumroad.com/l/facecam) | 40% off | $6.00 · one-time | — |
+| [FaceScreen](https://facescreen.app/) | 30% off | $4.19 · one-time | `FACESCREEN30` |
+| [FixImage](https://fiximage.net/black-friday) | 2× credits · first subscription term and subscriber packs, through Dec 1, 2026 (PT) | — | — |
+| [FL Studio](https://www.image-line.com/specials) | Up to 50% off | — | — |
+| [FluidCast](https://fluidcastapp.com/event.html) | 50% off | — | `BLACKFRIDAY2026LT` |
+| [Fresible Music](https://music.fresible.com/) | 50% off | — | — |
+| [Image to 3D AI](https://imageto3dai.org/black-friday) | 2× credits · first subscription term and subscriber packs, through Dec 1, 2026 (PT) | — | — |
+| [ImgVid](https://imgvid.net/black-friday) | 2× credits · first subscription term and subscriber packs, through Dec 1, 2026 (PT) | — | — |
+| [inReels](https://www.inreels.ai/pricing) | 50% off | — | `BLACKFRIDAY2026` |
+| [JSON2Video](https://json2video.com/pricing/blackfriday-2026/) | 25% off · first year | $299.70 / year · Pro, first year | — |
+| [Kavel](https://www.kavel.ai/pricing) | 2× credits | — | — |
+| [Kensa](https://www.kensa.cc/deals/black-friday) | 25% off | — | — |
+| [KeyScreen](https://keyscreen.app/) | 30% off | $4.19 · one-time | `KEYSCREEN30` |
+| [Keystro](https://keystro.app/#pricing) | 30% off · one-time licenses | $4.89 · Standard; $9.80 · Extended; $27.30 · Team | `BFKEYSTRO26` |
+| [LS Graphics](https://www.ls.graphics/) | 50% off | — | — |
+| [MatchCut FCP](https://matchcutfcp.aquaflamingolabs.com/) | 40% off | — | `BLACKFRIDAY26` |
+| [MingCute Animation](https://www.mingcute.com/animation) | 30% off | — | `BF2026` |
+| [MingCute ICONS](https://mgc.mingcute.com/) | 30% off | — | `BF2026` |
+| [MingCute Weather](https://mgcweather.framer.website/) | 30% off | — | `BF2026` |
+| [Motionflare](https://motionflare.ai/pricing) | 50% off · first month, new subscriptions | $14.50 / month · Pro, first month; $49.50 / month · Max, first month | — |
+| [Nano Banana](https://nanobanana.org/black-friday) | 50% off | — | — |
+| [NewYouGo](https://newyougo.com/pricing?promo=bf2026) | 20% off | — | — |
+| [Oil Studio](https://studio.oiloil.org/en/) | 20% off (extra off $39 launch; reg $49) | $31.20 · one-time (2 Macs) | `BFCM2026` |
+| [PAPLO](https://getpaplo.com/news/black-friday-2026) | 43% off | $3.99 · one-time | — |
+| [Picmal](https://picmal.app/pricing) | 50% off | From $14.50 · 1 Mac | `BLACKFRIDAY` |
+| [PicVideo](https://picvideo.net/black-friday) | 2× credits · first subscription term and subscriber packs, through Dec 1, 2026 (PT) | — | — |
+| [Pimosa](https://pimosa.app) | 40% off · Personal and Plus | Personal $17.40 · Plus $29.40 · one-time | `BLACKFRIDAY40` |
+| [Podwise](https://podwise.ai/) | 40% off · annual | From $42.48 / year | `BF2026` |
+| [Presentify](https://presentifyapp.com/) | 30% off | $9.80 · one-time | `PRESENTIFY30` |
+| [Rapidemo](https://getrapidemo.com/pricing) | 30% off | $75.60 / year | `BLACKFRIDAY26` |
+| [Reason Studios](https://www.reasonstudios.com/) | Up to 50% off | — | — |
+| [Recorder.app](https://apps.apple.com/app/apple-store/id6740995613?mt=8) | 60% off | $17.99 · lifetime | — |
+| [Redac](https://gracehuang.gumroad.com/l/redac/BLACKFRIDAY26) | 40% off | $3.00 · one-time | `BLACKFRIDAY26` |
+| [RemoveVideoBG.com](https://removevideobg.com/black-friday) | 2× credits · packs and first month; 6 extra months of credits · new annual plans · through Dec 1, 2026 (PT) | — | — |
+| [Renderly](https://renderly.video/pricing) | 30% off · first payment, new subscriptions | $20.30 / month · Creator, first month | `BLACKFRIDAY2026` |
+| [RenderPixels](https://renderpixels.com/) | 20% off | — | `BF2026` |
+| [ResizeGenius](https://gracehuang.gumroad.com/l/resizegenius/BLACKFRIDAY26) | 40% off | $6.00 · one-time | `BLACKFRIDAY26` |
+| [Rindraw](https://rindraw.com/black-friday-2026/) | 50% off | $6.49 · one-time | — |
+| [RocketScribe](https://rocketscribe.ai/) | Up to 60% off | From $69.00 · lifetime | — |
+| [ScreenSage Pro](https://screensage.pro/bf2026) | Up to 53% off | $209.90 · lifetime | — |
+| [Screenshot Studio](https://appstorescreenshotstudio.com/) | Up to 50% off subscriptions; 33% off lifetime | — | — |
+| [ScreenSnap Pro](https://www.screensnap.pro/) | 50% off | $19.50 · lifetime | `BLACKFRIDAY` |
+| [ScreenVerb](https://screenverb.com/pricing) | 50% off | $19.50 · lifetime | `SVBF2026` |
+| [Seedeo](https://seedeo.ai/black-friday) | 62% off credits; 64% off Pro annual | $99.00 / 20,000 credits; $129.00 / first year | `bf26_pack99` |
+| [Shotomatic](https://www.shotomatic.com/pricing?discount_code=BF2026) | Up to 40% off | $23.40 · lifetime | `BF2026` |
+| [Sip](https://sipapp.io/blackfriday/) | 50% off · Black Friday Nov 27–29; Cyber Monday Nov 30–Dec 2, 2026 | — | `BLACKFRIDAY26` / `CYBERMONDAY26` |
+| [Skylum Luminar](https://skylum.com/luminar/pricing) | Up to 77% off | $139.00 · one-time | — |
+| [Smooth Recorder](https://www.smoothrecorder.com/) | Lifetime offer | $19.00 · one-time | — |
+| [SmoothCapture](https://www.smoothcapture.app/pricing) | 50% off | $74.50 · lifetime | `BLACKFRIDAY26` |
+| [SmoothCut](https://smoothcut.studio/pricing) | 40% off | — | `BLACKFRIDAY40` |
+| [SnapDub](https://snapdub.ai/) | 20% off | — | `BLACKFRIDAY20` |
+| [Subscribr](https://subscribr.ai/pricing) | See offer | — | — |
+| [Super Resolution](https://superresolution.pro/black-friday) | 2× credits · first subscription term and subscriber packs, through Dec 1, 2026 (PT) | — | — |
+| [Unraster](https://unraster.ai/pricing) | 45% off · 150-credit pack | $43.95 · one-time | `BLACKFRIDAY45` |
+| [ViralReel](https://www.viralreel.app/pricing) | Up to 30% off · select one-time credit packs | US$16.00 · Popular, 180 credits; US$28.00 · Creator, 480 credits | — |
+| [YIX](https://yix.ai/pricing) | 50% off · first month of new monthly plans | From US$9.95 / month · Starter, first month | — |
+
+<a name="web"></a>
+
+<p align="center">
+  <img src="assets/web.webp" height="112" alt="">
+</p>
+<h2 align="center">Website Builders &amp; Templates</h2>
+
+| Product | Discount | Sale price | Code |
+| --- | --- | --- | --- |
+| [AdminKit](https://adminkit.io/pricing/) | 30% off | — | `BF2026` |
+| [CodedVisuals](https://codedvisuals.com/) | Up to 40% off | — | — |
+| [Codexpert and EasyCommerce](https://codexpert.io/coupon/) | Up to 70% off | $59.70 / year | — |
+| [Durable](https://durable.com/pricing) | See offer | — | — |
+| [FormNX](https://formnx.com/) | 50% off | — | — |
+| [Framer](https://www.framer.com/pricing) | See offer | — | — |
+| [GutSlider Pro](https://gutslider.com/black-friday/) | Up to 40% off | From $69.00 · lifetime | — |
+| [HextaUI Pro](https://hextaui.com/pricing) | Up to 40% off | $49.00 · early bird | — |
+| [Liite Lifetime Bundle](https://liite.co/lifetime) | 83% off | $249.00 · lifetime | — |
+| [MingCute UI](https://ui.mingcute.com/) | 30% off | — | `BF2026` |
+| [Must-Have Plugins](https://musthaveplugins.com/offer/) | Up to 70% off | — | — |
+| [Plugin Wizards](https://pluginwizards.com/black-friday/) | 40% off | — | `WIZARDS40` |
+| [RapidForm](https://rapidform.com/lifetime) | Lifetime offer | From $129.00 · lifetime | — |
+| [Scrollsequence](https://beta.scrollsequence.com/black-friday-cyber-monday-deals) | 50% off | — | — |
+| [Shadcn.io](https://www.shadcn.io/pricing) | See offer | — | — |
+| [ShipAhead](https://shipahe.ad/) | 50% off | — | — |
+| [Siter.io](https://siter.io/black-friday) | 35% off · first payment · Nov 16–Dec 1, 2026 | $54.60 / year · Solo, first year | `BLACKFRIDAY35` |
+| [Slides by Designmodo](https://designmodo.com/black-friday/) | Up to 40% off · yearly plans · until Nov 30, 2026 | — | `BLACK` |
+| [SportyBlocks](https://sportyblocks.com/?discount=BLACKFRIDAY) | 40% off | $29.00 · license | `BLACKFRIDAY` |
+| [Systeme.io](https://blackfriday.systeme.io/) | 40% off | $170.00 / year · Startup | — |
+| [Wordify](https://wordify.com/black-friday/) | 50% off | — | `BF50` |
+| [WP User Frontend Pro](https://wedevs.com/wp-user-frontend-pro/pricing/) | Up to 50% off | $398.00 · lifetime | — |
+| [ZipWP](https://zipwp.com/black-friday/) | Up to 47% off | — | — |
+
+<a name="productivity"></a>
+
+<p align="center">
+  <img src="assets/productivity.webp" height="112" alt="">
+</p>
+<h2 align="center">Productivity &amp; Utilities</h2>
+
+| Product | Discount | Sale price | Code |
+| --- | --- | --- | --- |
+| [ActionClip](https://actionclip.app/black-friday-deal) | 25% off | $9.00 · lifetime | — |
+| [ActiveDock 2](https://noteifyapp.com/activedock/) | 30% off | $41.99 · lifetime | `MACPLUSBLACKFRIDAY26` |
+| [Aevo](https://aevo.so/en) | 30% off | — | — |
+| [Almighty](https://indiegoodies.com/almighty) | 50% off | $7.49 · lifetime | `INDIEGOODIESBF26` |
+| [AntShot](https://antshot.com/) | 35% off | $25.35 · lifetime | `BLACKFRIDAY26` |
+| [AppsByMo](https://appsbymo.app/) | 50% off | — | `BLACKFRIDAY` |
+| [Aurio](https://aurio.dev/) | 25% off | $30.00 · one-time | `BLACKFRIDAY26` |
+| [Beaming](https://trybeaming.app/) | 40% off | — | `BLACKFRIDAY40` |
+| [Check Engine SEO](https://checkengineseo.com/pricing/) | Black Friday sale · through Dec 2, 2026 | $19.99 · one-time | — |
+| [CheckCam](https://checkcam.zorrinapps.com/#black-friday) | 50% off Lifetime (regularly $14.99 USD) | $7.49 USD · lifetime | `BFCM26` |
+| [Chronoid](https://www.chronoid.app/pricing) | 50% off | $74.50 · lifetime | `BLACKFRIDAY26` |
+| [Chute](https://appsbymo.app/chute/) | 50% off | — | `BLACKFRIDAY` |
+| [Circleback](https://circleback.ai/pricing) | See offer | — | — |
+| [Clappia](https://www.clappia.com/black-friday-offer) | 50% off · annual plans, new customers · through Dec 31, 2026 | — | `BLACKFRD` |
+| [Classic Commander](https://noteifyapp.com/classic-commander/) | 30% off | — | `MACPLUSBLACKFRIDAY26` |
+| [CleanClip](https://pricing.cleanclip.cc/src) | 30% off | $20.99 · one-time | `BF2026` |
+| [Clipboard Manager Pro](https://clipboardman.com/) | 35% off | $15.59 / year | `BF2026` |
+| [Command-Tab Plus 2](https://noteifyapp.com/command-tab-plus/) | 30% off | $20.99 · lifetime | `MACPLUSBLACKFRIDAY26` |
+| [CoolDock](https://cooldock.app/) | 50% off | €19.99 · lifetime | `BLACK2026FRIDAY50` |
+| [Cozy](https://cozyjournal.app/) | 50% off | $24.50 · one-time | `BLACKFRIDAY` |
+| [Crisp](https://crispvideo.app/pricing/) | Black Friday sale · through Dec 2, 2026 | $9.99 · one-time | — |
+| [Cue (AppsByMo)](https://appsbymo.app/cue/) | 50% off | $14.50 · one-time | `BLACKFRIDAY` |
+| [Cue (iOS)](https://apps.apple.com/app/id6805111378) | 25% off Pro | $18.90 · lifetime | `BLACKFRIDAY2026` |
+| [datacheck.cc](https://datacheck.cc/en/pricing) | 30% off · one-time packs and perpetual licenses | From HK$81.20 · one-time | — |
+| [Dayora](https://www.dayora.ai/black-friday) | 40% off | $43.20 / year | — |
+| [Deckloud](https://deckloud.com/black-friday/) | 40% off | $22.99 · lifetime | `BF2026` |
+| [Deletti](https://deletti.app/#black-friday) | 50% off Single Lifetime (regularly $17.99 USD) | $8.99 USD · lifetime | `BFCM26` |
+| [Dictionaries](https://dictionaries.io/) | 50% off | $9.99 · lifetime | `BF26` |
+| [DiskMate](https://diskmate.app) | 50% off | $5.00 · lifetime | — |
+| [DockFlow](https://dockflowapp.io/) | 50% off | — | `BLACK2026FRIDAY50` |
+| [DockMagic](https://dockmagic.app/#dm-pricing) | Up to 50% off | From $12.99 · lifetime | — |
+| [DockView 2](https://noteifyapp.com/dockview/) | 30% off | $34.99 · lifetime | `MACPLUSBLACKFRIDAY26` |
+| [DockX](https://dockx.app/) | 25% off | — | — |
+| [Dropshare](https://dropshare.app/) | $10 off | $29.00 · license | — |
+| [Duckboard](https://www.duckboard.pro/) | 20% off | $23.20 · one-time | `BLACK2026FRIDAY` |
+| [Email Me](https://emailmeapp.net/) | 23% off | $9.99 / year | — |
+| [emcee](https://fuzzyfoundry.com/emcee) | See offer | — | `BLACKFRIDAY26` |
+| [Emojist](https://appsbymo.app/emojist/) | 50% off | — | `BLACKFRIDAY` |
+| [Everlog Journal](https://apps.apple.com/app/everlog-journal/id1519935634) | 50% off | $29.99 · lifetime | — |
+| [ExtraBar](https://extrabar.app/) | 50% off | — | `BLACK2026FRIDAY50` |
+| [ExtraDock](https://extradock.app/) | 50% off | €19.99 · lifetime | `BLACK2026FRIDAY50` |
+| [Fadeclock](https://fadeclock.app/#price) | 50% off · through Nov 30, 2026 (PT) | $6.00 · one-time | `BF2026` |
+| [FileOctopus](https://www.fileoctopus.com/black-friday.html) | 50% off | $14.99 · one-time, 2 Macs | `BLACKFRIDAY2026` |
+| [Files to Notion](https://www.files2notion.com/) | 20% off | $31.20 · one-time | `BLACK2026FRIDAY` |
+| [Fileside](https://www.fileside.app/) | 50% off | $16.50 · lifetime | `BLKFRD26` |
+| [Float](https://float.gilla.fun/#pricing) | 40% off · Nov 26–Dec 1, 2026 (PT) | $2.99 · lifetime | `BF26FLOAT` |
+| [Folder Preview Pro](https://anybox.ltd/folder-preview-pro) | 30% off | — | — |
+| [Fresh Notch](https://freshnotch.com/#pricing) | See offer | — | `BFRIDAY` |
+| [Gramcheck](https://extensions.loopspec.com/gramcheck) | 51% off | $19.00 · one-time | — |
+| [Habit Pixel](https://habitpixel.com/get) | 33% off | $19.99 · lifetime | — |
+| [iKnow Suite](https://iknowmydisplay.com/suite) | 25% off | $5.99 · one-time | — |
+| [iKnowMyDisplay](https://iknowmydisplay.com/) | 25% off | — | — |
+| [iKnowMyMac](https://iknowmymac.com/) | 25% off | — | — |
+| [InfiniDesk](https://infinidesk.app/) | 30% off | — | `INFINIBLACK` |
+| [Iruka](https://iruka.sh/black-friday) | 30% off | $13.99 · one-time | `BF30` |
+| [KeyboardStack](https://keyboardstack.com/) | 50% off | $14.99 · lifetime | — |
+| [Kilobat Pro](https://kilobat.app/) | 30% off | $20.30 · one-time | `BLACKFRIDAY30` |
+| [KTool](https://ktool.io/pricing) | 17% off | $149.00 · lifetime | — |
+| [LinkShip](https://linkship.net/pricing) | 20% off | From $53.59 / year · first year | `BLACKFRIDAY2026` |
+| [Mac 4 Breakfast](https://www.mac4breakfast.app/) | 50% off | $4.99 · one-time | `BLACKFRIDAY26` |
+| [MacPlus Software Mac apps](https://noteifyapp.com/apps/) | 30% off | Varies by app | `MACPLUSBLACKFRIDAY26` |
+| [Margin](https://appsbymo.app/margin/) | 50% off | $4.99 · Mac App Store | `BLACKFRIDAY` |
+| [MeetingDebrief](https://meetingdebrief.com/) | 35% off | — | `BFCM2026` |
+| [MeetMic](https://meetmic.app/buy) | 55% off · lifetime · Nov 23–Dec 10, 2026 | $26.55 · lifetime | `BF26` |
+| [Mic to Speaker: Microphone](https://apps.apple.com/us/app/mic-to-speaker-microphone/id6751250098) | 40% off | $29.99 · lifetime | — |
+| [MouseUp](https://mouseup.app/pricing) | 50% off | $4.00 · lifetime | `MMFBF2026` |
+| [MultiDock 2](https://noteifyapp.com/multidock/) | 30% off | $27.99 · lifetime | `MACPLUSBLACKFRIDAY26` |
+| [MuteDeck](https://mutedeck.com/) | 35% off | — | `BFCM2026` |
+| [NeoTiler](https://getneotiler.com/) | 30% off | $6.99 · one-time | `BF30` |
+| [NewsNinja](https://apps.apple.com/us/app/ai-rss-reader-newsninja/id6504148117?platform=vision) | 50% off | — | — |
+| [Noteline](https://noteline.io/pricing) | 50% off | — | — |
+| [OkayTab](https://okaytab.app/) | 30% off · first billing period | $2.51 · first month | `BLACKFRIDAY2026` |
+| [Options Matrix Pro](https://www.optionsmatrixpro.com/black-friday) | 50% off · first year or first 3 months | From US$50.00 / year · first year; from US$5.00 / month · first 3 months | — |
+| [Outlier](https://outlier.host/pricing/) | Black Friday sale · through Dec 2, 2026 | $16.99 · one-time | — |
+| [Overcal](https://indiegoodies.com/overcal) | 50% off | $3.99 · lifetime | `INDIEGOODIESBF26` |
+| [Parallels Desktop for Mac](https://www.parallels.com/products/desktop/buy/) | 50% off | — | — |
+| [Paste](https://pasteapp.io/black-friday-2026) | 50% off · first year | $14.99 / year · first year | `BLACKFRIDAY2026` |
+| [PastePal](https://indiegoodies.com/pastepal) | 50% off | $7.49 · lifetime | `INDIEGOODIESBF26` |
+| [PeakHour](https://peakhour.app/) | 30% off | $34.99 · lifetime | — |
+| [Perch](https://perch.run/black-friday) | 40% off | $17.40 · lifetime | `BLACKFRIDAY2026` |
+| [PixelVault](https://pixelvault.dev/blackfriday/) | 50% off | — | `BLACKFRIDAY2026` |
+| [Pretty Progress – Countdown](https://prettyprogress.app/download) | 50% off | $29.99 · lifetime | — |
+| [Protego for Reddit](https://apps.apple.com/us/app/protego-for-reddit/id6737959724) | 50% off | — | — |
+| [Quick Exposé 3](https://noteifyapp.com/quick-expose/) | 30% off | $27.99 · one-time | `MACPLUSBLACKFRIDAY26` |
+| [Ratio](https://useratio.app/) | 30% off | From $13.99 · one-time | `BLACKFRIDAY26` |
+| [Roomtape](https://extensions.loopspec.com/roomtape) | 69% off | $9.00 · one-time | — |
+| [SaveMode](https://indiegoodies.com/savemode) | 50% off | — | `INDIEGOODIESBF26` |
+| [Scrubs](https://getscrubs.app/) | 40% off | $8.99 · one-time | `BLACKFRIDAY26` |
+| [Scry](https://appsbymo.app/scry/) | 50% off | $12.00 · one-time | `BLACKFRIDAY` |
+| [SetLatch](https://setlatch.com/cyber-monday) | 30% off · first year | From $203.00 / year · first year | — |
+| [ShiftPlus](https://shiftplus.app/black-friday/) | 40% off | From $14.40 · lifetime | — |
+| [Shiori](https://shioriapp.io/) | 50% off | — | `BLACK2026FRIDAY50` |
+| [SlapMac](https://slapmac.com/) | 30% off | $9.09 · one-time | `BLACKFRIDAY26` |
+| [Snapperon](https://snapperon.com/) | 50% off · first 12 months, first year or lifetime | US$1.00 / month · first 12 months; US$10.00 / year · first year; US$19.50 · lifetime | `BLACKFRIDAY26` |
+| [Soluna](https://appsbymo.app/soluna/) | 50% off | — | `BLACKFRIDAY` |
+| [SpaceBroom](https://spacebroom.app/en/) | 30% off | — | `BLACKFRIDAY26` |
+| [Spacepal](https://getspacepal.com/black-friday/) | 20% off | $7.99 · one-time | — |
+| [SpaceWise 2.0 (Mac)](https://www.spacewisemac.in/pricing) | See offer | — | — |
+| [Stage View](https://noteifyapp.com/stage-view/) | 30% off | $5.59 · lifetime | `MACPLUSBLACKFRIDAY26` |
+| [SubManager](https://submanager.app/) | 50% off | $4.99 · lifetime | — |
+| [Sum](https://sumtranscribe.com/pricing) | 50% off · first month or first year of Sum Pro (Web), through Nov 30 (US Eastern Time) | — | `SUMBF50` |
+| [SupaSidebar](https://supasidebar.com/) | 50% off | $39.50 · lifetime | `SIDEBARBF50` |
+| [SuperTab 7](https://noteifyapp.com/supertab/) | 30% off | $34.99 · lifetime | `MACPLUSBLACKFRIDAY26` |
+| [Tab Finder 2](https://noteifyapp.com/tab-finder/) | 30% off | $27.99 · lifetime | `MACPLUSBLACKFRIDAY26` |
+| [Tabhive](https://www.tabhive.app/) | 40% off | $42.00 · license | `BF2026` |
+| [Tasks](https://apps.apple.com/app/apple-store/id1502903102?mt=8) | Lifetime offer | $29.99 · lifetime | — |
+| [TextSniper](https://textsniper.app/) | 70% off | — | `BFCM26` |
+| [Thurayya](https://appsbymo.app/thurayya/) | 50% off | — | `BLACKFRIDAY` |
+| [Tidix](https://tidix.app/) | 69% off | $9.00 · one-time | `BLACKFRIDAY2026` |
+| [Todowing](https://todowing.com/) | 40% off | $5.99 · lifetime | `BF2026` |
+| [Transcrybe](https://transcrybe.app/) | 50% off | — | — |
+| [Tree Outliner](https://noteifyapp.com/tree-outliner/) | 30% off | $20.99 · lifetime | `MACPLUSBLACKFRIDAY26` |
+| [Tutti](https://tutti.barrybarrywu.com/#pricing) | 30.8% off | US$8.99 · one-time | — |
+| [Typefu](https://indiegoodies.com/typefu) | 50% off | $3.99 · lifetime | `INDIEGOODIESBF26` |
+| [Upto](https://macupto.com/) | 10% off | $13.49 / first year · 5 Macs | `UPTOBLACKFRIDAY` |
+| [Vigil](https://appsbymo.app/vigil/) | 50% off | — | `BLACKFRIDAY` |
+| [VoiceOS](https://www.voiceos.com/pricing) | See offer | — | — |
+| [What Happened](https://appsbymo.app/whathappened/) | 50% off | — | `BLACKFRIDAY` |
+| [WhatPulse](https://whatpulse.org/) | 35% off | — | `BFCM2026` |
+| [Wick](https://appsbymo.app/wick/) | 50% off | — | `BLACKFRIDAY` |
+| [Winch](https://getwinch.app/#pricing) | 30% off | $27.30 · one-time, 2 Macs | `BLACKFRIDAY2026` |
+| [Wins](https://wins.cool/) | 40% off | — | `BF_26` |
+| [Wishbar](https://wishbar.app/black-friday) | 50% off | $19.00 · one-time | — |
+| [XFlow](https://foxecom.com/pages/bfcm-2026) | 35% off | — | — |
+| [Y-Pod](https://www.y-pod.app/#black-friday) | 50% off | $49.99 · lifetime | — |
+| [Yonder](https://appsbymo.app/yonder/) | 50% off | — | `BLACKFRIDAY` |
+| [ZxClip](https://zxclip.com/) | 70% off | $24.00 · lifetime | — |
+
+<a name="business"></a>
+
+<p align="center">
+  <img src="assets/business.webp" height="112" alt="">
+</p>
+<h2 align="center">Business &amp; Marketing</h2>
+
+| Product | Discount | Sale price | Code |
+| --- | --- | --- | --- |
+| [Airbridge](https://www.airbridge.io/en/black-friday) | 50% off | — | `BLACKFRIDAY26` |
+| [Appfigures](https://appfigures.com/platform/pricing) | 50% off · 12 months, up to $200 off per month | — | `BF2650` |
+| [ASO Atlas](https://asoatlas.com/) | 30% off · first year of the annual plan | $70.00 / year · first year | `BLACKWEEK30` |
+| [AUTX AI Visibility Check](https://autx.ai/) | 20% off | $39.20 · report | `LAUNCH20` |
+| [BearConnect](https://bearconnect.io/pricing/) | 50% off · first 6 months | — | — |
+| [BizPeel](https://bizpeel.com/pricing) | 50% off · first month; 20% off · first year | From $14.95 / month · Starter, first month | — |
+| [Broadcast](https://sendbroadcast.net/black-friday) | $100 off · one-time license | $150.00 · one-time, Regular License | `BLACKFRIDAY26` |
+| [Buffer](https://buffer.com/pricing) | See offer | — | — |
+| [BundleWP](https://bundlewp.com/complete-business-software-bundle/) | 87% off · 11-product lifetime bundle | $129.00 · one-time | `BUNDLE129` |
+| [Chatbase](https://www.chatbase.co/pricing) | See offer | — | — |
+| [Citation Rocket](https://www.citationrocket.com/pricing) | 40% off · lifetime | $59.00 · one-time, Lifetime | — |
+| [CiteWing](https://citewing.com/) | 36% off Pro; 50% off submissions | $95.00 / month · Pro | — |
+| [Clientish](https://clientish.co/black-friday-client-management-portal-deal/) | 30% off | $67.20 / year | `BF30` |
+| [ConnectWizard](https://apps.apple.com/us/app/asc-analytics-connectwizard/id6747314580) | 50% off | $50.00 / year | — |
+| [DataFast](https://datafa.st/) | See offer | — | — |
+| [Digital Carnage](https://digitalcarnage.info/) | 25% off | — | — |
+| [Directify](https://directify.app/founders) | 56% off | $599.00 / 2 years · Growth | — |
+| [Directory Ideas](https://directoryideas.ai/) | 33% off · lifetime | $59.00 · one-time, Lifetime | — |
+| [EngageBay](https://www.engagebay.com/offer) | 40% off | — | — |
+| [Fathom Analytics](https://usefathom.com/docs/account/discount-code) | See offer | — | — |
+| [Fyxer](https://partners.fyxer.com/bergside) | See offer | — | — |
+| [Growave](https://www.growave.io/bfcm-deals) | 20% off | $159.00 / month · Growth | — |
+| [HeyStream](https://heystream.com/pricing?coupon=BF2026) | 40% off · first year of annual Launch, Growth or Scale, new customers · trial signup required | US$1,072.80 / year · Growth, first year | `BF2026` |
+| [HeySummit](https://heysummit.com/pricing?coupon=V3UlY3Iz) | 40% off · first year of annual Starter, Growth or Success, new customers · trial signup required | US$234.00 / year · Starter, first year | `V3UlY3Iz` |
+| [Heyy](https://www.heyy.io/pricing) | See offer | — | — |
+| [Highseat](https://highseat.com/pricing?billing=yearly) | 40% off · first year of annual plans, new customers | From $54.00 / year · first year | — |
+| [Hostify](https://hostify.com/black-friday-2026) | 50% off | — | — |
+| [Keyword Race](https://keywordrace.com/) | About 40% off · lifetime | $35.00 · one-time | — |
+| [Kindclerk](https://kindclerk.com/#pricing) | 30% off · first 3 months | From $14.00 / month · first 3 months | — |
+| [LandinTools](https://tools.landin.page/advertise) | 50% off | $24.50 / year · Featured listing | `BF2026` |
+| [Later](https://later.com/black-friday-sale/) | 6 months free | $37.50 / month · billed yearly | — |
+| [LinkBunny](https://getlinkbunny.com/pricing#black-friday-2026) | 30% off | $147.00 / year | `BLACKFRIDAY2026` |
+| [MagicPost](https://magicpost.in/blog/magicpost-black-friday) | Up to 60% off | From $19.00 / month · billed yearly | — |
+| [MailCheap](https://mailcheap.ai/pricing) | See offer | — | — |
+| [Mailtea](https://mailtea.app/pricing#black-friday) | 3 months free · new customers, first 100 redemptions | $0.00 · Pro 25K for 3 months, then $16.00 / month | `BLACKFRIDAY26` |
+| [Nuelink](https://offer.nuelink.com/mcp/) | 50% off · annual | $144.00 / year · Standard, first year | `BFCM26` |
+| [Omnisend](https://www.omnisend.com/bfcm/) | 30% off | — | — |
+| [OmniSocials](https://omnisocials.com/pricing) | See offer | — | — |
+| [Outmano](https://outmano.com/pricing) | 30% off · first 12 months | From $34.30 / month · first 12 months | `BF2026` |
+| [Outpublished](https://outpublished.com/black-friday) | 40% off | — | — |
+| [Pabbly Plus](https://blackfriday.pabbly.com/) | 44% off | $799.00 / year | — |
+| [PageDuel](https://pageduel.com/pricing) | 40% off | $5.40 / month | `BF2026` |
+| [Pagerly](https://pagerly.io/) | 20% off | — | `BF20` |
+| [Picmim](https://picmim.com/) | 50% off | — | `PICMIM50` |
+| [Portico](https://portico.run/lifetime) | 25% off | From $37.00 · lifetime | — |
+| [Postcards by Designmodo](https://designmodo.com/black-friday/) | Up to 40% off · yearly plans · until Nov 30, 2026 | — | `BLACK` |
+| [Posteady](https://www.posteady.com/black-friday?promo=BF26) | 50% off | $174.00 / year | `BF26` |
+| [Postiz](https://postiz.com/pricing) | See offer | — | — |
+| [Quotion](https://quotion.co/#pricing) | 30% off | $8.40 / month | `BLACKFRIDAY2026` |
+| [Rank Math PRO](https://rankmath.com/offer/) | See offer | — | — |
+| [Ranked AI](https://www.ranked.ai/pricing) | See offer | — | — |
+| [RankInPublic](https://rankinpublic.xyz/#pricing) | Lifetime offer | $97.00 · lifetime | — |
+| [Rapid Indexer](https://rapid-indexer.com/) | Up to 40% bonus credits | Varies by top-up | — |
+| [Referly Atlas](https://www.referly.so/atlas/ltd) | Up to 78% off | From $299.00 · one-time | — |
+| [RenewRoster](https://renewroster.com/pricing) | 50% off | $75.00 / year | — |
+| [Sabi](https://meetsabi.com/pages/blackfriday) | About 50% off · 6 months of Sabi Pro | US$495.00 / 6 months | — |
+| [Semrush](https://semrush.sjv.io/e4x4N1) | Up to 17% off | — | — |
+| [Sender](https://www.sender.net/pricing/) | See offer | — | — |
+| [Sequenzy](https://sequenzy.com/black-friday) | 30% off | From $143.50 / year | `BLACKFRIDAY` |
+| [Sponsonizer](https://sponsonizer.com/) | 50% off | $49.50 / year | `BF2026` |
+| [Starview](https://indiegoodies.com/starview) | 50% off | $44.50 · lifetime | `INDIEGOODIESBF26` |
+| [SwiftERM](https://swifterm.com/black-friday/) | 40% off | — | `BLACKFRIDAY26` |
+| [SyncMyGroup](https://syncmygroup.com/) | 20% off | — | `BF20` |
+| [SyncSignature](https://syncsignature.com/) | 2 years for price of 1 | $180.00 / 2 years · up to 5 users | — |
+| [Terlido](https://terlido.com/pricing) | 40% off | From $23.40 / seat / month · Email Pro | `BF2026` |
+| [Tickabee](https://tickabee.com/black-friday-2026) | 50% off | $9.50 / month | `OFF50` |
+| [Umami Manager](https://apps.apple.com/de/app/umami-analytics-manager/id6462423358) | 25% off | — | — |
+| [Unspam.email](https://unspam.email/black-friday) | 35% off · first invoice · Nov 16–Dec 1, 2026 | — | `BLACKFRIDAY35` |
+| [Updately](https://updately.ai/) | 20% off | — | `BF20` |
+| [Uprankly Link Builder](https://www.uprankly.com/link-builder) | 72% off | — | `BFCM72` |
+| [Vemetric](https://vemetric.com/) | 30% off | — | `BF2026` |
+| [VibeView](https://vibeview.io/) | Up to 30% off | — | — |
 
 ## Contributing
 
-To add or update a deal, follow the [contribution guide](CONTRIBUTING.md) to open a pull request, or use the **Add or update a deal** issue form. The tables are generated from the product files in [data/deals/2026/](data/deals/2026/).
+Add or update a row in the relevant category and open a pull request. Use a direct product link, a short discount, a sale price with its currency and billing term, and the exact coupon code. Use `—` for missing information. Keep product names alphabetical and product rows text-only. Decorative artwork lives in `assets/`.
 
-If you're submitting your own product, star the repo first. We may remove or reorder low-quality listings.
-
----
-
-## Disclaimer
-
-This page contains affiliate links, meaning we may earn a commission at no additional cost to you if you make a purchase through these links.
+Translations can be added as `i18n/README_<language>.md` with a link in the language bar.
